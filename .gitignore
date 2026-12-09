@@ -1,0 +1,7 @@
+# 8he9-a658d9
+*.log
+tmp/
+target/
+*.gem
+node_modules/
+# 7zdq-07d7
