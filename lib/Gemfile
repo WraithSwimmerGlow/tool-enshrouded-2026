@@ -1,0 +1,5 @@
+# tool-enshrouded-2026 gems (build 8he9-a658d9)
+source "https://rubygems.org"
+
+gem "rspec"
+# 7sbd-4d88
