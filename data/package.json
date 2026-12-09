@@ -1,0 +1,16 @@
+{
+  "build": "8he9-a658d9",
+  "stack": [
+    "java",
+    "rust",
+    "ruby",
+    "typescript"
+  ],
+  "flags": {
+    "core": true,
+    "utils": false,
+    "misc": false
+  },
+  "revision": 912,
+  "rev": "cgap-8208"
+}
